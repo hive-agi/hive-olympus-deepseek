@@ -3,9 +3,16 @@
  ;; Sibling checkouts during development go in the untracked local.deps.edn:
  ;;   clojure -Sdeps "$(cat local.deps.edn)" -M:test
  :deps {org.clojure/clojure {:mvn/version "1.12.6"}
-        io.github.hive-agi/hive-olympus {:mvn/version "0.1.12"}}
+        io.github.hive-agi/hive-olympus {:mvn/version "0.2.4"}}
 
  :aliases
  {:test {:extra-paths ["test"]
          :jvm-opts ["-Xmx1g"]
-         :main-opts ["-m" "hive-olympus-deepseek.test-runner"]}}}
+         :main-opts ["-m" "hive-olympus-deepseek.test-runner"]}
+
+  ;; Release tasks (clojure -T:build <task>): coordinates in version.edn,
+  ;; the version floor in VERSION. release.yml drives verify-license, bump
+  ;; and deploy.
+  :build {:deps {io.github.hive-agi/hive-build {:mvn/version "0.3.5"}}
+          :jvm-opts ["-Xmx1g"]
+          :ns-default hive-build.api}}}

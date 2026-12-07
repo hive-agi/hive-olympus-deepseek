@@ -3,7 +3,7 @@ name: test
 # The hermetic suite only. It resolves entirely from Clojars, so it runs on a
 # clean checkout with no sibling working trees present.
 #
-# There is no release job: this brick is a manifest, carries no src/ and is not published to Clojars.
+# Publishing is release.yml's job: this brick is a manifest with no src/, released to Clojars as a resources-only jar.
 on:
   push:
     branches: [main]
