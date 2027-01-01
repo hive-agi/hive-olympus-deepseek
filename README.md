@@ -1,5 +1,14 @@
 # hive-olympus-deepseek
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-olympus-deepseek.svg)](https://clojars.org/io.github.hive-agi/hive-olympus-deepseek)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-olympus-deepseek)](https://cljdoc.org/d/io.github.hive-agi/hive-olympus-deepseek/CURRENT)
+[![release](https://github.com/hive-agi/hive-olympus-deepseek/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-olympus-deepseek/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 Olympus in the DeepSeek Harness (dsh). This brick has no code: it is one
 manifest that mounts `hive-olympus.harness/addon-ctor` with
 `{:olympus/host "hive.deepseek"}`. The core (`hive.olympus`) renders the agent
